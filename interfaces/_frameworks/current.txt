@@ -1,0 +1,10 @@
+# Do not change this file except to add new interfaces. Changing
+# pre-existing interfaces will fail VTS and break framework-only OTAs
+
+# Framework HALs
+e5337819a2cc8fa78f42fce0a84f1b7a3f61d84641011c0d68142f9fd753b46e miku.frameworks.displayservice@1.0::types
+51031694aa85b3349fe9fa23e651cfba187486219e3cf70be8541c7a49bc4447 miku.frameworks.displayservice@1.0::IDisplayEventReceiver
+152aeb7a9d11cf85d24ef5796b3205a121b4a0351a67069eb10238a95ed39c41 miku.frameworks.displayservice@1.0::IDisplayService
+d7ce856746aa137468c8a065c2ea40ce65e0ceead4bde0e03327c2c377bb0b3d miku.frameworks.displayservice@1.0::IEventCallback
+
+# There should be no more HIDL HALs - please use AIDL instead.
