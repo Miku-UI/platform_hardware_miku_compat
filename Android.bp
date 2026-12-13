@@ -291,6 +291,7 @@ cc_library_shared {
 cc_library_shared {
     name: "libaudioclient_shim",
     shared_libs: [
+        "libaudiobase",
         "libaudioclient",
         "libutils",
         "liblog"
@@ -686,6 +687,7 @@ cc_library_shared {
     shared_libs: [
         "android.media.audio.common.types-V5-cpp",
         "audioclient-types-aidl-cpp",
+        "libaudiobase",
         "libaudioclient",
         "libaudiofoundation",
         "libutils",
